@@ -82,4 +82,4 @@ Chi tiết cây file: **`docs/project/CONTEXT.md` §2**.
 
 ## License
 
-Theo quyết định chủ repo (chưa ghi nếu chưa có file LICENSE).
+MIT, see [LICENSE](LICENSE).

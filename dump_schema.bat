@@ -11,11 +11,11 @@ setlocal
 ::
 :: HOST : aws-0-<region>.pooler.supabase.com  (dien dung <region> tu Dashboard, VD ap-southeast-1)
 :: PORT : 5432  (Session pooler — KHONG dung 6543 transaction pooler; pg_dump khong hop)
-:: USER : postgres.<project_ref>  (VD postgres.otezblwpbjbahsvfjocf — co hau toi project ref)
+:: USER : postgres.<project_ref>  (VD postgres.<project_ref> — co hau toi project ref)
 :: ============================================================
 set HOST=aws-1-eu-central-1.pooler.supabase.com
 set PORT=5432
-set USER=postgres.otezblwpbjbahsvfjocf
+set "USER=postgres.<project_ref>"
 set DBNAME=postgres
 set OUTDIR=supabase\db_dump_schema
 
